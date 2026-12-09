@@ -16,17 +16,17 @@
 | thread/04_gil_cpu_vs_io.py | • CPU 작업과 I/O 작업을 순차, 쓰레드, 프로세스로 비교 (GIL) |
 | thread/05_threadpool_executor.py | • `ThreadPoolExecutor`의 `submit`, `as_completed`, `map`, 예외 처리 |
 | thread/06_queue_producer_consumer.py | • `queue.Queue`로 손님(생산자)과 요리사(소비자) 3명<br>• `task_done`, `join`, 종료 신호 `None` |
-| thread/07_fastapi_threadpool | • FastAPI `def` + `time.sleep`, `async def` + `time.sleep`, `async def` + `await asyncio.sleep` 비교<br>• `client.py`: 동시 요청 5개 (강사 제공) |
+| thread/07_fastapi_threadpool | • FastAPI `def` + `time.sleep`, `async def` + `time.sleep`, `async def` + `await asyncio.sleep` 비교<br>• `client.py`: 동시 요청 5개 (교안) |
 | thread/08_practice_order_system.py | • 종합 과제: 재고 15개에 주문 20건 동시, Lock 유무 비교<br>• 도전: Lock 안에서 예약만 해서 4배 빠르게 |
 | thread/09_backpressure.py | • `Queue(maxsize=3)`로 빠른 생산자를 느린 소비자에 맞추기 (수업 공지 코드) |
 | thread/10_corutine.py | • 06 생산자, 소비자를 `asyncio.Queue`와 코루틴 3개로 바꾼 것 |
 | async/01_coroutine_basics | • 아침 준비(물, 토스트, 계란)로 순차 await, `gather`, `create_task`, async 안의 `time.sleep` 비교 |
 | async/02_fastapi_async | • 마이페이지 조회 3개를 순차 3초 → `gather` 1초 |
 | async/03_sync_vs_async | • `/sync`, `/async`, `/blocking`, `/fixed`(`run_in_threadpool`)<br>• `bench.py`: 순차 10, 동시 10, 동시 50 측정 (강사 제공) |
-| async/04_external_api | • `httpx.AsyncClient`로 외부 API 3개 동시 호출, `wait_for` 타임아웃<br>• 하나라도 실패하면 504, 502 / `return_exceptions=True`로 부분 실패 허용<br>• `services.py`: 외부 서비스 흉내 서버 (강사 제공) |
+| async/04_external_api | • `httpx.AsyncClient`로 외부 API 3개 동시 호출, `wait_for` 타임아웃<br>• 하나라도 실패하면 504, 502 / `return_exceptions=True`로 부분 실패 허용<br>• `services.py`: 외부 서비스 흉내 서버 (교안) |
 | async/05_practice_health_check | • 종합 과제: URL 여러 개를 `Semaphore`로 개수를 제한해 동시에 점검<br>• up, down, timeout, error 집계 |
 
-각 async 폴더의 `test_main.py`는 강사가 준 채점 테스트.
+각 async 폴더의 `test_main.py`는 채점 테스트 교안.
 
 ### 폴더 사이 관계
 
