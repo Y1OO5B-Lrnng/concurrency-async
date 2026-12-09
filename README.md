@@ -22,7 +22,7 @@
 | thread/10_corutine.py | • 06 생산자, 소비자를 `asyncio.Queue`와 코루틴 3개로 바꾼 것 |
 | async/01_coroutine_basics | • 아침 준비(물, 토스트, 계란)로 순차 await, `gather`, `create_task`, async 안의 `time.sleep` 비교 |
 | async/02_fastapi_async | • 마이페이지 조회 3개를 순차 3초 → `gather` 1초 |
-| async/03_sync_vs_async | • `/sync`, `/async`, `/blocking`, `/fixed`(`run_in_threadpool`)<br>• `bench.py`: 순차 10, 동시 10, 동시 50 측정 (강사 제공) |
+| async/03_sync_vs_async | • `/sync`, `/async`, `/blocking`, `/fixed`(`run_in_threadpool`)<br>• `bench.py`: 순차 10, 동시 10, 동시 50 측정 (교안) |
 | async/04_external_api | • `httpx.AsyncClient`로 외부 API 3개 동시 호출, `wait_for` 타임아웃<br>• 하나라도 실패하면 504, 502 / `return_exceptions=True`로 부분 실패 허용<br>• `services.py`: 외부 서비스 흉내 서버 (교안) |
 | async/05_practice_health_check | • 종합 과제: URL 여러 개를 `Semaphore`로 개수를 제한해 동시에 점검<br>• up, down, timeout, error 집계 |
 
