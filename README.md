@@ -10,21 +10,21 @@
 
 | 폴더 | 실습 내용 |
 |---|---|
-| labs_y1oo5b/thread/01_thread_basic.py | • `threading.Thread(target=...)`, `start`, `join`<br>• 다운로드 3개를 순차 3초 → 쓰레드 1초 |
-| labs_y1oo5b/thread/02_args_result_daemon.py | • `args`로 인자 넘기기, 결과를 dict 칸에 따로 받기<br>• `Thread` 상속 클래스, 데몬 쓰레드 |
-| labs_y1oo5b/thread/03_race_condition_lock.py | • 은행 출금과 `counter += 1`로 경쟁 상태 만들기<br>• `with lock:`으로 막기 |
-| labs_y1oo5b/thread/04_gil_cpu_vs_io.py | • CPU 작업과 I/O 작업을 순차, 쓰레드, 프로세스로 비교 (GIL) |
-| labs_y1oo5b/thread/05_threadpool_executor.py | • `ThreadPoolExecutor`의 `submit`, `as_completed`, `map`, 예외 처리 |
-| labs_y1oo5b/thread/06_queue_producer_consumer.py | • `queue.Queue`로 손님(생산자)과 요리사(소비자) 3명<br>• `task_done`, `join`, 종료 신호 `None` |
-| labs_y1oo5b/thread/07_fastapi_threadpool | • FastAPI `def` + `time.sleep`, `async def` + `time.sleep`, `async def` + `await asyncio.sleep` 비교<br>• `client.py`: 동시 요청 5개 (강사 제공) |
-| labs_y1oo5b/thread/08_practice_order_system.py | • 종합 과제: 재고 15개에 주문 20건 동시, Lock 유무 비교<br>• 도전: Lock 안에서 예약만 해서 4배 빠르게 |
-| labs_y1oo5b/thread/09_backpressure.py | • `Queue(maxsize=3)`로 빠른 생산자를 느린 소비자에 맞추기 (수업 공지 코드) |
-| labs_y1oo5b/thread/10_corutine.py | • 06 생산자, 소비자를 `asyncio.Queue`와 코루틴 3개로 바꾼 것 |
-| labs_y1oo5b/async/01_coroutine_basics | • 아침 준비(물, 토스트, 계란)로 순차 await, `gather`, `create_task`, async 안의 `time.sleep` 비교 |
-| labs_y1oo5b/async/02_fastapi_async | • 마이페이지 조회 3개를 순차 3초 → `gather` 1초 |
-| labs_y1oo5b/async/03_sync_vs_async | • `/sync`, `/async`, `/blocking`, `/fixed`(`run_in_threadpool`)<br>• `bench.py`: 순차 10, 동시 10, 동시 50 측정 (강사 제공) |
-| labs_y1oo5b/async/04_external_api | • `httpx.AsyncClient`로 외부 API 3개 동시 호출, `wait_for` 타임아웃<br>• 하나라도 실패하면 504, 502 / `return_exceptions=True`로 부분 실패 허용<br>• `services.py`: 외부 서비스 흉내 서버 (강사 제공) |
-| labs_y1oo5b/async/05_practice_health_check | • 종합 과제: URL 여러 개를 `Semaphore`로 개수를 제한해 동시에 점검<br>• up, down, timeout, error 집계 |
+| thread/01_thread_basic.py | • `threading.Thread(target=...)`, `start`, `join`<br>• 다운로드 3개를 순차 3초 → 쓰레드 1초 |
+| thread/02_args_result_daemon.py | • `args`로 인자 넘기기, 결과를 dict 칸에 따로 받기<br>• `Thread` 상속 클래스, 데몬 쓰레드 |
+| thread/03_race_condition_lock.py | • 은행 출금과 `counter += 1`로 경쟁 상태 만들기<br>• `with lock:`으로 막기 |
+| thread/04_gil_cpu_vs_io.py | • CPU 작업과 I/O 작업을 순차, 쓰레드, 프로세스로 비교 (GIL) |
+| thread/05_threadpool_executor.py | • `ThreadPoolExecutor`의 `submit`, `as_completed`, `map`, 예외 처리 |
+| thread/06_queue_producer_consumer.py | • `queue.Queue`로 손님(생산자)과 요리사(소비자) 3명<br>• `task_done`, `join`, 종료 신호 `None` |
+| thread/07_fastapi_threadpool | • FastAPI `def` + `time.sleep`, `async def` + `time.sleep`, `async def` + `await asyncio.sleep` 비교<br>• `client.py`: 동시 요청 5개 (강사 제공) |
+| thread/08_practice_order_system.py | • 종합 과제: 재고 15개에 주문 20건 동시, Lock 유무 비교<br>• 도전: Lock 안에서 예약만 해서 4배 빠르게 |
+| thread/09_backpressure.py | • `Queue(maxsize=3)`로 빠른 생산자를 느린 소비자에 맞추기 (수업 공지 코드) |
+| thread/10_corutine.py | • 06 생산자, 소비자를 `asyncio.Queue`와 코루틴 3개로 바꾼 것 |
+| async/01_coroutine_basics | • 아침 준비(물, 토스트, 계란)로 순차 await, `gather`, `create_task`, async 안의 `time.sleep` 비교 |
+| async/02_fastapi_async | • 마이페이지 조회 3개를 순차 3초 → `gather` 1초 |
+| async/03_sync_vs_async | • `/sync`, `/async`, `/blocking`, `/fixed`(`run_in_threadpool`)<br>• `bench.py`: 순차 10, 동시 10, 동시 50 측정 (강사 제공) |
+| async/04_external_api | • `httpx.AsyncClient`로 외부 API 3개 동시 호출, `wait_for` 타임아웃<br>• 하나라도 실패하면 504, 502 / `return_exceptions=True`로 부분 실패 허용<br>• `services.py`: 외부 서비스 흉내 서버 (강사 제공) |
+| async/05_practice_health_check | • 종합 과제: URL 여러 개를 `Semaphore`로 개수를 제한해 동시에 점검<br>• up, down, timeout, error 집계 |
 
 각 async 폴더의 `test_main.py`는 강사가 준 채점 테스트.
 
@@ -397,16 +397,16 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
 # thread
-cd labs_y1oo5b\thread
+cd thread
 pip install -r requirements.txt
 python 08_practice_order_system.py              # 01~06, 08~10 모두 같은 방법
 
-cd labs_y1oo5b\thread\07_fastapi_threadpool
+cd thread\07_fastapi_threadpool
 uvicorn main:app                                # 터미널 1
 python client.py                                # 터미널 2
 
 # async
-cd labs_y1oo5b\async
+cd async
 pip install -r requirements.txt
 cd 02_fastapi_async
 pytest -v                                       # 각 폴더 채점 (서버 안 띄워도 됨)
